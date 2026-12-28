@@ -39,17 +39,7 @@ if(chips)filter(new URLSearchParams(location.search).get('tech')||'');
 $$('.skills .tags span').forEach(function(s){s.title='Show projects using '+s.textContent;s.onclick=function(){location.href='projects.html?tech='+encodeURIComponent(s.textContent.trim())}});
 
 /* contact */
-if($('#send'))$('#copyMail').onclick=function(){var t=this.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){toast('Email copied')},function(){toast('Press Ctrl+C to copy')})};
-if($('#send'))$('#send').onclick=function(){var n=$('#n'),e=$('#e'),m=$('#m'),fm=$('#fm'),bad=false;
- [n,e,m].forEach(function(x){x.classList.remove('bad')});
- if(!n.value.trim()){n.classList.add('bad');bad=true}
- if(!/^\S+@\S+\.\S+$/.test(e.value.trim())){e.classList.add('bad');bad=true}
- if(m.value.trim().length<5){m.classList.add('bad');bad=true}
- fm.className='form-msg'+(bad?' err':'');
- if(bad){fm.textContent='Please fill in your name, a valid email, and a message.';return}
- var body=m.value.trim()+'\n\n— '+n.value.trim()+' ('+e.value.trim()+')';
- location.href='mailto:fabilaian@sac.edu.ph?subject='+encodeURIComponent('Portfolio message from '+n.value.trim())+'&body='+encodeURIComponent(body);
- fm.textContent='Opening your email app…';toast('Almost there!')};
+if($('#copyMail'))$('#copyMail').onclick=function(){var t=this.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){toast('Email copied')},function(){toast('Press Ctrl+C to copy')})};
 })();
 
 (function(){
