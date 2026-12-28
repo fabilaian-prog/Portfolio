@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Projects | Ian Jude C. Fabila</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="prog"></div><div id="cursor"></div><div id="toast" role="status"></div>
+<button id="top" class="icon-btn" aria-label="Back to top">↑</button>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html">&lt;IJF<span>/</span>&gt;</a>
+    <div><nav aria-label="Main"><ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="seminars.html">Seminars</a></li>
+      <li><a class="on" aria-current="page" href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul></nav><button class="icon-btn" id="theme" aria-label="Toggle light or dark theme">◐</button></div>
+  </div>
+</header>
+
+<main>
+  <section class="s" id="projects"><div class="wrap">
+    <div class="title"><h1>Projects</h1></div>
+    <div class="chips" id="chips" aria-label="Filter projects by technology"></div>
+    <div class="projects">
+      <article class="panel card">
+        <div class="thumb" style="background:#0c1330;padding:16px"><img src="image/piladrive.png" alt="PilaDrive logo" style="max-width:100%;max-height:100%;object-fit:contain"></div>
+        <div class="body">
+          <h3>PilaDrive</h3>
+          <p>A web-based queue and dispatch management system for public utility jeepneys (PUJ) at Robinsons Terminal, San Jose, Antique. Features driver queuing, SMS notifications via PhilSMS, QR check-ins, and a PWA driver dashboard.</p>
+          <div class="tags"><span>PHP</span><span>MySQL</span><span>Tailwind CSS</span><span>PWA</span><span>PhilSMS</span></div>
+          <a href="https://github.com/fabilaian-prog/PilaDrive" target="_blank" rel="noopener">View project</a>
+        </div>
+      </article>
+      <article class="panel card">
+        <div class="thumb" style="background:#0c1330;padding:16px"><img src="image/jeepes.png" alt="JeePeS logo" style="max-width:100%;max-height:100%;object-fit:contain"></div>
+        <div class="body">
+          <h3>JeePeS</h3>
+          <p>A full-featured Flutter mobile app for PUJ dispatch and fleet management across Antique. Supports six user roles (commuter, driver, dispatcher, cooperative, operator, admin), real-time Firestore queues, QR boarding, live maps, and fare calculation.</p>
+          <div class="tags"><span>Flutter</span><span>Dart</span><span>Firebase</span><span>Firestore</span><span>Google Maps</span></div>
+          <a href="https://puj-commuter.vercel.app" target="_blank" rel="noopener">Live demo</a> &nbsp;·&nbsp;
+          <a href="https://github.com/fabilaian-prog/JeePeS" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+      <article class="panel card">
+        <div class="thumb" style="background:#0c1330;padding:16px"><img src="image/cropconnect.png" alt="CropConnect logo" style="max-width:100%;max-height:100%;object-fit:contain"></div>
+        <div class="body">
+          <h3>CropConnect</h3>
+          <p>A PHP web marketplace that bridges local farmers and buyers. Features product listings, shopping cart, order tracking, buyer-farmer messaging, and admin-verified identity using Face++ facial recognition.</p>
+          <div class="tags"><span>PHP</span><span>MySQL</span><span>Tailwind CSS</span><span>Face++ API</span></div>
+          <a href="https://github.com/fabilaian-prog/Crop_Connect" target="_blank" rel="noopener">View project</a>
+        </div>
+      </article>
+      <article class="panel card">
+        <div class="thumb" style="background:#0c1330;padding:16px"><img src="image/mastermuscle.webp" alt="Master Muscle logo" style="max-width:100%;max-height:100%;object-fit:contain"></div>
+        <div class="body">
+          <h3>Master Muscle Website</h3>
+          <p>A responsive gym website built as a WS-101 course project. Showcases the Master Muscle Establishment with animated scroll effects (AOS), an image carousel, and a modern layout using Tailwind CSS and Flowbite.</p>
+          <div class="tags"><span>HTML</span><span>Tailwind CSS</span><span>Flowbite</span><span>AOS</span></div>
+          <a href="https://mastermuscle.vercel.app" target="_blank" rel="noopener">Live demo</a> &nbsp;·&nbsp;
+          <a href="https://github.com/fabilaian-prog/Master_Muscle_Website" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+      <article class="panel card">
+        <div class="thumb" style="background:#0c1330;padding:16px"><img src="image/arps.png" alt="Cyberian ARPS logo" style="max-width:100%;max-height:100%;object-fit:contain"></div>
+        <div class="body">
+          <h3>Cyberian ARPS</h3>
+          <p>Antique Risk Prevention System — a hackathon entry for KomSai Hack 2026: RiskReady hosted by UP Miag-ao. A PWA for disaster preparedness with one-tap SOS alerts, smart evacuation routing, real-time weather, live incident mapping, and an offline AI chatbot.</p>
+          <div class="tags"><span>PWA</span><span>PHP</span><span>Hackathon</span><span>Leaflet</span><span>PhilSMS</span></div>
+          <a href="https://antique-arps.com" target="_blank" rel="noopener">Live demo</a> &nbsp;·&nbsp;
+          <a href="https://github.com/fabilaian-prog/Cyberian-ARPS" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+    </div>
+  </div></section>
+</main>
+
+<footer>© 2026 Ian Jude C. Fabila · BSIT, St. Anthony’s College</footer>
+<script src="script.js"></script>
+</body>
+</html>

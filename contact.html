@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact | Ian Jude C. Fabila</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="prog"></div><div id="cursor"></div><div id="toast" role="status"></div>
+<button id="top" class="icon-btn" aria-label="Back to top">↑</button>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html">&lt;IJF<span>/</span>&gt;</a>
+    <div><nav aria-label="Main"><ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="seminars.html">Seminars</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a class="on" aria-current="page" href="contact.html">Contact</a></li>
+    </ul></nav><button class="icon-btn" id="theme" aria-label="Toggle light or dark theme">◐</button></div>
+  </div>
+</header>
+
+<main>
+  <section class="s" id="contact"><div class="wrap">
+    <div class="title"><h1>Contact</h1></div>
+    <div class="contact">
+      <div class="panel">
+        <ul>
+          <li><span>Email</span><button class="copy" id="copyMail" type="button" title="Click to copy">fabilaian@sac.edu.ph</button></li>
+          <li><span>Phone</span><b>+63 927 207 8082</b></li>
+          <li><span>GitHub</span><a href="https://github.com/fabilaian-prog">github.com/fabilaian-prog</a></li>
+          <li><span>Facebook</span><a href="https://www.facebook.com/ianjude.fabila/">facebook.com/ianjude.fabila</a></li>
+          <li><span>Location</span><b>Tubudan, San Jose, Antique</b></li>
+        </ul>
+      </div>
+      <div class="panel">
+        <label for="n">Your name</label><input id="n" type="text" placeholder="Full name">
+        <label for="e">Your email</label><input id="e" type="email" placeholder="name@example.com">
+        <label for="m">Message</label><textarea id="m" rows="4" placeholder="Write your message"></textarea>
+        <button class="btn solid" id="send" type="button">Send message</button>
+        <p class="form-msg" id="fm" aria-live="polite"></p>
+      </div>
+    </div>
+  </div></section>
+</main>
+
+<footer>© 2026 Ian Jude C. Fabila · BSIT, St. Anthony’s College</footer>
+<script src="script.js"></script>
+</body>
+</html>
